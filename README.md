@@ -1,6 +1,6 @@
 # Pairing Partner
 
-Pairing Partner is a learning-focused OpenCode pairing workflow. The agent acts as the **Driver**, while the engineer stays engaged as the **Navigator**: making decisions, examining tradeoffs, reviewing meaningful increments, and understanding not just what changed but why.
+Pairing Partner is a learning-focused pairing workflow for AI coding harnesses, with OpenCode as its first implementation target. The agent acts as the **Driver**, while the engineer stays engaged as the **Navigator**: making decisions, examining tradeoffs, reviewing meaningful increments, and understanding not just what changed but why.
 
 ## Why
 
@@ -18,20 +18,30 @@ Pairing Partner instead aims to make the engineering process visible and partici
 
 The long-term vision includes a persistent, learner-controlled profile that distinguishes general engineering experience from familiarity with a particular language, framework, domain, or practice. That is a later milestone rather than a prerequisite for the first working version.
 
+## Architecture direction
+
+The project is **portable-core, OpenCode-first**:
+
+- A single harness-neutral pairing protocol will live in a portable [Agent Skills](https://agentskills.io/) core.
+- A thin OpenCode integration will make the protocol reliably active; installing a skill and governing a session are separate concerns.
+- Portable scenarios and a behavioral rubric will define parity across harnesses without requiring identical wording or capabilities.
+
+Claude Code is the intended second validation target, and Codex is deferred. Skill-only consumption, native integrations, and optional managed capabilities may offer different guarantees. Whether skill-only distribution is a supported MVP experience or an experimental way to consume the core remains an open question.
+
+Generators, shared hooks, plugins, and MCP-based persistence should be introduced only when demonstrated needs justify them.
+
 ## Project status
 
-Pairing Partner is in the **design phase**. No OpenCode agent or plugin has been implemented yet.
+Pairing Partner is in the **design phase**. No skill, OpenCode agent, or plugin has been implemented yet.
 
 Product and technical decisions are being developed in [GitHub Issues](https://github.com/sipple/pairing-partner/issues), with sequencing tracked in the public [Pairing Partner Project](https://github.com/users/sipple/projects/1).
 
 Current design threads:
 
 - [Core pairing protocol](https://github.com/sipple/pairing-partner/issues/1)
-- [MVP OpenCode delivery mechanism](https://github.com/sipple/pairing-partner/issues/2)
+- [Portable core and OpenCode-first delivery](https://github.com/sipple/pairing-partner/issues/2)
 - [Persistent learner profile](https://github.com/sipple/pairing-partner/issues/3)
-- [Learning-focused behavioral evaluation](https://github.com/sipple/pairing-partner/issues/4)
-
-The current direction is an agent-first MVP, with commands where they improve learner control. A plugin should be introduced only when observed needs—such as structured checkpoint enforcement or profile tooling—justify the additional complexity.
+- [Activation and learning-focused behavioral evaluation](https://github.com/sipple/pairing-partner/issues/4)
 
 ## License
 
