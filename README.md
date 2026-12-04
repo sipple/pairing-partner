@@ -22,7 +22,14 @@ The long-term vision includes a persistent, learner-controlled profile that dist
 
 Pairing Partner is in the **design phase**. No OpenCode agent or plugin has been implemented yet.
 
-Product and technical decisions are being developed in [GitHub Issues](https://github.com/sipple/pairing-partner/issues), with sequencing tracked in the [Pairing Partner Project](https://github.com/users/sipple/projects).
+Product and technical decisions are being developed in [GitHub Issues](https://github.com/sipple/pairing-partner/issues), with sequencing tracked in the public [Pairing Partner Project](https://github.com/users/sipple/projects/1).
+
+Current design threads:
+
+- [Core pairing protocol](https://github.com/sipple/pairing-partner/issues/1)
+- [MVP OpenCode delivery mechanism](https://github.com/sipple/pairing-partner/issues/2)
+- [Persistent learner profile](https://github.com/sipple/pairing-partner/issues/3)
+- [Learning-focused behavioral evaluation](https://github.com/sipple/pairing-partner/issues/4)
 
 The current direction is an agent-first MVP, with commands where they improve learner control. A plugin should be introduced only when observed needs—such as structured checkpoint enforcement or profile tooling—justify the additional complexity.
 
