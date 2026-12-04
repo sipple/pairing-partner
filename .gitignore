@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local agent and research artifacts
+.tmp/
+
+# Future TypeScript implementation artifacts
+node_modules/
+dist/
+coverage/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
