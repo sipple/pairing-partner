@@ -1,5 +1,5 @@
 ---
-description: Start peer pairing and frame a task together
+description: Start a Pairing Partner session and frame a task together
 agent: pairing-partner
 ---
 
